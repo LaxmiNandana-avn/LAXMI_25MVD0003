@@ -4,8 +4,6 @@
 
 | :exclamation: Important Note            |
 |-----------------------------------------|
-
-# Cache-Aware Performance Counters for Microwatt
 # Cache-Aware Performance Counters for Microwatt
 
 ## Project Description
